@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Rapport de Reconnaissance — scanme.nmap.org</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #0d1117; color: #c9d1d9; margin: 40px; }
+  h1 { color: #58a6ff; border-bottom: 2px solid #58a6ff; padding-bottom: 10px; }
+  h2 { color: #79c0ff; margin-top: 30px; }
+  .info { background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 15px; margin: 10px 0; }
+  .port { display: inline-block; background: #1f6feb; color: white; padding: 3px 10px; border-radius: 4px; margin: 3px; }
+  .cve { background: #161b22; border-left: 4px solid #f85149; padding: 10px; margin: 8px 0; border-radius: 4px; }
+  .cve.haute { border-color: #f85149; }
+  .cve.moyenne { border-color: #e3b341; }
+  .score { font-weight: bold; color: #f85149; }
+  .score.moyenne { color: #e3b341; }
+  .banniere { font-family: monospace; color: #8b949e; font-size: 12px; }
+  .tag { background: #21262d; padding: 2px 8px; border-radius: 4px; font-size: 12px; margin: 2px; display: inline-block; }
+  footer { margin-top: 50px; color: #8b949e; font-size: 12px; border-top: 1px solid #30363d; padding-top: 10px; }
+</style>
+</head>
+<body>
+<h1>🔍 Rapport de Reconnaissance</h1>
+<div class="info">
+  <strong>Cible :</strong> scanme.nmap.org<br>
+  <strong>IP :</strong> 45.33.32.156<br>
+  <strong>Date :</strong> 2026-06-21 17:37<br>
+  <strong>Outil :</strong> ReconTool v1.0 — Charles Ondoua
+</div>
+
+<h2>🔌 Ports ouverts</h2>
+
+<div class="info">
+  <span class="port">22/tcp</span>
+  <strong>SSH</strong><br>
+  <span class="banniere">SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13</span>
+</div>
+
+<div class="info">
+  <span class="port">80/tcp</span>
+  <strong>HTTP</strong><br>
+  <span class="banniere">HTTP/1.1 200 OK
+Date: Sun, 21 Jun 2026 08:37:15 GMT
+Server: Apache/2.4.7 (Ubuntu)
+Accept-Ranges: bytes
+Vary: Accept-Encoding
+Connection: close
+Content-Type: text/html</span>
+</div>
+
+
+<h2>🌐 Informations DNS</h2>
+<div class="info">
+  
+  <strong>A</strong> :
+  <span class="tag">45.33.32.156</span><br>
+  
+</div>
+
+
+
+<h2>⚠️ Vulnérabilités CVE</h2>
+
+<h3>openssh OpenSSH</h3>
+
+
+<h3>apache 2.4.7</h3>
+
+<div class="cve haute">
+  <strong>CVE-2017-7679</strong>
+  <span class="score ">Score: 7.5</span><br>
+  mod_mime buffer overread allows remote code execution
+</div>
+
+<div class="cve haute">
+  <strong>CVE-2017-7668</strong>
+  <span class="score ">Score: 7.5</span><br>
+  ap_find_token buffer overread vulnerability
+</div>
+
+<div class="cve moyenne">
+  <strong>CVE-2014-0226</strong>
+  <span class="score moyenne">Score: 6.8</span><br>
+  Race condition in mod_status allows heap buffer overflow
+</div>
+
+
+
+<footer>Rapport généré le 2026-06-21 17:37 — ReconTool v1.0 | Usage légal uniquement</footer>
+</body>
+</html>
